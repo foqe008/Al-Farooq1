@@ -1,0 +1,16 @@
+{
+  "name": "Al-Farooq Cloud Accounting",
+  "short_name": "الفاروق",
+  "description": "نظام الفاروق المحاسبي السحابي - إدارة الخزينة والديون والعملات",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2845/2845892.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "requestFramePermissions": []
+}
